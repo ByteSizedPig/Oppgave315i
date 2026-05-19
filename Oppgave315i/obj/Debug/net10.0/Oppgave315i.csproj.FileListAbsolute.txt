@@ -1,0 +1,14 @@
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\bin\Debug\net10.0\Oppgave315i.exe
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\bin\Debug\net10.0\Oppgave315i.deps.json
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\bin\Debug\net10.0\Oppgave315i.runtimeconfig.json
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\bin\Debug\net10.0\Oppgave315i.dll
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\bin\Debug\net10.0\Oppgave315i.pdb
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.AssemblyInfoInputs.cache
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.AssemblyInfo.cs
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.csproj.CoreCompileInputs.cache
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.dll
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\refint\Oppgave315i.dll
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.pdb
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\Oppgave315i.genruntimeconfig.cache
+C:\Users\Oem\RiderProjects\Oppgave315i\Oppgave315i\obj\Debug\net10.0\ref\Oppgave315i.dll
