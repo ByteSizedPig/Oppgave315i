@@ -9,6 +9,7 @@ class Program
 
     static void ShowHelpText()
     {
+        //push commit test
         Console.WriteLine("PasswordGenerator");
         Console.WriteLine("Options:");
         Console.WriteLine("- l = liten bokstav");
