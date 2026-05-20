@@ -3,6 +3,9 @@
 namespace Oppgave315i;
 
 class Program
+
+//test commit
+
 {
     static readonly Random Random = new Random();
 
