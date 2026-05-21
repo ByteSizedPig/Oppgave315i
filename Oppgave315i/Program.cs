@@ -7,6 +7,88 @@ class Program
 {
     static readonly Random Random = new Random();
 
+    static void Main(string[] args)
+    {
+        if (!IsValid(args))
+        {
+            ShowHelpText();
+            return;
+        }
+
+        Console.Write("Password: ");
+        PasswordGenerator(args);
+    }
+    
+    
+    static void PasswordGenerator(string[] args)
+    {
+        //Console.WriteLine(length);
+        //Console.WriteLine(options);
+        
+        string pattern = args[1];
+        //konverterer første index i args til integer
+        int totalLength = int.Parse(args[0]);
+
+        //sørger for at lengden til pattern er samme som ønsket lengde på passord
+        for(int i = pattern.Length;i < totalLength;i++)
+        {
+            pattern += "l";
+        }
+
+        while(pattern.Length>0){
+            switch (pattern[^1])
+            {
+                case 'l':
+                    WriteRandomLowerCaseLetter();
+                    break;
+
+                case 'L':
+                    WriteRandomUpperCaseLetter();
+                    break;
+
+                case 'd':
+                    WriteRandomDigit();
+                    break;
+
+                case 's':
+                    WriteRandomSpecialCharacter();
+                    break;
+            }
+
+            pattern = pattern[..^1];
+        }
+        Console.WriteLine();
+
+    }
+    
+    static void WriteRandomLowerCaseLetter()
+    {
+        Console.Write(GetRandomLetter('a', 'z'));
+    }
+    static void WriteRandomUpperCaseLetter()
+    {
+        Console.Write(GetRandomLetter('A', 'Z'));
+    }
+        
+    // Random.Next(5,15) til å fullføre WriteRandomDigit()
+    static void WriteRandomDigit()
+    {
+        //password += "5";
+        int digit = Random.Next(0, 10);
+        Console.Write(digit);
+    }
+    static void WriteRandomSpecialCharacter()
+    {
+        string spesialtegn = "!\"#¤%&/(){}[]";
+        int index = Random.Next(0, spesialtegn.Length);
+        Console.Write(spesialtegn[index]);
+    }
+
+    static char GetRandomLetter(char min, char max)
+    {
+        return (char)Random.Next(min, max);
+    }
+
     static void ShowHelpText()
     {
         //push commit test
@@ -46,100 +128,23 @@ class Program
 
     }
 
-    static void Main(string[] args)
-    {
-        if (!IsValid(args))
-        {
-            ShowHelpText();
-            return;
-        }
-        else
-        {
-            PasswordGenerator(args);
-        }
-        
-        string input = Console.ReadLine();
+    //string input = Console.ReadLine();
 
-        //konverterer input til en array
-        string[] call = input.Split(" ");
-        
-        //fjerner første index fra array
-        string[] args = call[1..];
+    //konverterer input til en array
+    //string[] call = input.Split(" ");
 
-        //if (call.Length < 3)
-        //{
-        //    ShowHelpText();
-        //}
-        //if (IsValid(args))
-        //{
-        //    PasswordGenerator(args);
-        //}
-        //Console.WriteLine(call.Length);
-    }
-    
-    
-    static string password = "";   
-    static void PasswordGenerator(string[] args)
-    {
-        //Console.WriteLine(length);
-        //Console.WriteLine(options);
+    //fjerner første index fra array
+    //string[] args = call[1..];
 
-        
-        string pattern = args[1];
-        //konverterer første index i args til integer
-        int totalLength = int.Parse(args[0]);
-
-        //sørger for at lengden til pattern er samme som ønsket lengde på passord
-        for(int i = pattern.Length;i < totalLength;i++)
-        {
-            pattern += "l";
-        }
-
-        while(pattern.Length>0){
-            switch (pattern[^1])
-            {
-                case 'l':
-                    WriteRandomLowerCaseLetter();
-                    break;
-
-                case 'L':
-                    WriteRandomUpperCaseLetter();
-                    break;
-
-                case 'd':
-                    WriteRandomDigit();
-                    break;
-
-                case 's':
-                    WriteRandomSpecialCharacter();
-                    break;
-            }
-
-            pattern = pattern[..^1];
-        }
-        Console.WriteLine(password);
-        
-        static void WriteRandomLowerCaseLetter()
-        {
-            Console.Write(RandomLetter('a', 'z'));
-        }
-        void WriteRandomUpperCaseLetter()
-        {
-            Console.Write(RandomLetter('A', 'Z'));
-        }
-        
-        // Random.Next(5,15) til å fullføre WriteRandomDigit()
-        static void WriteRandomDigit()
-        {
-            //password += "5";
-            int digit = Random.Next(0, 10);
-            Console.Write(digit);
-        }
-        void WriteRandomSpecialCharacter()
-        {
-            string spesialtegn = "!\"#¤%&/(){}[]";
-        }
-
-    }
+    //if (call.Length < 3)
+    //{
+    //    ShowHelpText();
+    //}
+    //if (IsValid(args))
+    //{
+    //    PasswordGenerator(args);
+    //}
+    //Console.WriteLine(call.Length);
 
 }
+
