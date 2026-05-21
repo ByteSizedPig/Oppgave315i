@@ -45,9 +45,16 @@ class Program
         return true;
 
     }
-
-    static void Main(string[] args)
+    
+    static void Main()
     {
+        string input = Console.ReadLine();
+
+        //konverterer input til en array
+        string[] call = input.Split(" ");
+        
+        //fjerner første index fra array
+        string[] args = call[1..];
         if (!IsValid(args))
         {
             ShowHelpText();
@@ -58,13 +65,6 @@ class Program
             PasswordGenerator(args);
         }
         
-        string input = Console.ReadLine();
-
-        //konverterer input til en array
-        string[] call = input.Split(" ");
-        
-        //fjerner første index fra array
-        string[] args = call[1..];
 
         //if (call.Length < 3)
         //{
@@ -107,7 +107,8 @@ class Program
                     break;
 
                 case 'd':
-                    WriteRandomDigit();
+                    Console.Write(Random.Next(5,15));
+                    //WriteRandomDigit();
                     break;
 
                 case 's':
@@ -117,29 +118,36 @@ class Program
 
             pattern = pattern[..^1];
         }
-        Console.WriteLine(password);
+        //Console.WriteLine(password);
         
+
+    }
         static void WriteRandomLowerCaseLetter()
         {
-            Console.Write(RandomLetter('a', 'z'));
+            char randomLower = (char)Random.Next(97, 122);
+            //password += randomLower.ToString();
+
+            Console.Write(randomLower);
         }
-        void WriteRandomUpperCaseLetter()
-        {
-            Console.Write(RandomLetter('A', 'Z'));
+         static void WriteRandomUpperCaseLetter()
+         {
+             char randomUpper = (char)Random.Next(65, 90);
+            //password += randomUpper;
+            Console.Write(randomUpper);
         }
         
         // Random.Next(5,15) til å fullføre WriteRandomDigit()
         static void WriteRandomDigit()
         {
-            //password += "5";
+            //password += Random.Next(0, 10);
             int digit = Random.Next(0, 10);
             Console.Write(digit);
         }
-        void WriteRandomSpecialCharacter()
+        static void WriteRandomSpecialCharacter()
         {
-            string spesialtegn = "!\"#¤%&/(){}[]";
+            char randomSpecial = (char)Random.Next(33, 47);
+            //password += randomSpecial;
+            //string spesialtegn = "!\"#¤%&/(){}[]";
+            Console.Write(randomSpecial);
         }
-
-    }
-
 }
